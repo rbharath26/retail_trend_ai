@@ -1,0 +1,29 @@
+
+======================================================================
+   URGENT REPLENISHMENT ORDERS - PURCHASING DEPARTMENT
+   Date: January 10, 2026
+======================================================================
+
+🚨 CRITICAL - ORDER IMMEDIATELY (Stock: 0-5 units)
+==================================================
+• Japanese Koi Motif Shirt
+  Match Method: 🖼️ AI Image Analysis (79% confidence)
+  Reason: 🚨 Trend 'Japanese Koi Motif Shirt' matched with 78.7% confidence but has critically low stock (8 units).
+  Current Stock: 8 units
+  RECOMMENDED ORDER: 200 units
+------------------------------
+
+⚠️ MEDIUM PRIORITY - ORDER WITHIN 7 DAYS (Stock: 5-50 units)
+==================================================
+• Abstract Geometric Shirt
+  Match Method: 🖼️ AI Image Analysis (79% confidence)
+  Reason: ⚠️ Trend 'Abstract Geometric Shirt' matched with 79.2% confidence but has low stock (12 units).
+  Current Stock: 12 units
+  RECOMMENDED ORDER: 50 units
+------------------------------
+
+ORDER SUMMARY:
+• Critical Orders: 1 items
+• Medium Priority: 1 items
+• Total Items to Order: 2
+• 🖼️ Items Identified via AI Image Analysis: 13

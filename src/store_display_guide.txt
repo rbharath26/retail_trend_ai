@@ -1,0 +1,57 @@
+
+======================================================================
+   STORE DISPLAY GUIDE - SALES ASSOCIATES
+   January 2026 Trend-Based Merchandising
+======================================================================
+
+🏆 TOP 5 TRENDING ITEMS - Feature These!
+==================================================
+1. 🖼️ Rose Garden Silk Tie
+   Item: Rose Garden Silk Tie
+   Status: ✅ PROMOTE - Stock: 15 units
+   Match: 99% confidence (Image Ai)
+   Price: $85
+   💡 Selling Points: Trending style, high demand
+   📋 Display Tip: Feature prominently with good lighting
+
+2. 🖼️ Cherry Blossom Drape Shirt
+   Item: Soft Cherry Blossom Dress Shirt
+   Status: ✅ PROMOTE - Stock: 8 units
+   Match: 94% confidence (Image Ai)
+   Price: $120
+   💡 Selling Points: Trending style, high demand
+   📋 Display Tip: Feature prominently with good lighting
+
+3. 🖼️ Botanical Fern Print Vest
+   Item: Botanical Fern Print Shirt
+   Status: ✅ PROMOTE - Stock: 12 units
+   Match: 89% confidence (Image Ai)
+   Price: $95
+   💡 Selling Points: Trending style, high demand
+   📋 Display Tip: Feature prominently with good lighting
+
+4. 🖼️ Tropical Palm Leaf Shirt
+   Item: Botanical Fern Print Shirt
+   Status: ✅ PROMOTE - Stock: 12 units
+   Match: 89% confidence (Image Ai)
+   Price: $95
+   💡 Selling Points: Trending style, high demand
+   📋 Display Tip: Feature prominently with good lighting
+
+5. 🖼️ Lavender Field Print Shirt
+   Item: Botanical Fern Print Shirt
+   Status: ✅ PROMOTE - Stock: 12 units
+   Match: 87% confidence (Image Ai)
+   Price: $95
+   💡 Selling Points: Trending style, high demand
+   📋 Display Tip: Feature prominently with good lighting
+
+
+==================================================
+MERCHANDISING TIPS:
+• 🖼️ 13 items verified by AI image analysis
+• Group similar colors and patterns together for visual impact
+• Use proper lighting to highlight textures and patterns
+• Cross-sell accessories with suits and shirts
+• Keep high-confidence items at eye level
+• Update displays weekly based on AI analysis results
